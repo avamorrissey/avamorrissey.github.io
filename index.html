@@ -1,0 +1,320 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+
+	<title>Dr. Ava Morrissey | Astrophysicist</title>
+
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+	<link rel="stylesheet" href="assets/css/main.css" />
+
+	<style>
+
+		html, body {
+			width: 100%;
+			height: 100%;
+			margin: 0;
+			padding: 0;
+		}
+
+		body {
+
+			background-image:
+				linear-gradient(
+					rgba(20, 25, 28, 0.45),
+					rgba(20, 25, 28, 0.45)
+				),
+				url("images/background.jpg");
+
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+
+			display: flex;
+			justify-content: center;
+			align-items: center;
+
+			overflow: hidden;
+
+			font-family: Georgia, serif;
+			color: #e8e8e8;
+		}
+
+		body:before,
+		#header,
+		#footer {
+			display: none !important;
+		}
+
+		#main {
+
+			margin-left: 0 !important;
+			width: 100% !important;
+			max-width: 100% !important;
+
+			display: flex !important;
+			justify-content: center !important;
+			align-items: center !important;
+
+			padding: 0 !important;
+		}
+
+		.site-card {
+
+			width: min(980px, calc(100vw - 4rem));
+			height: min(700px, calc(100vh - 4rem));
+
+			background: rgba(58, 66, 70, 0.88);
+
+			border-radius: 32px;
+			overflow: hidden;
+
+			display: grid;
+			grid-template-columns: 42% 58%;
+
+			box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+		}
+
+		/* LEFT PANEL */
+
+		.profile-panel {
+
+			padding: 3rem 3.2rem;
+
+			border-right: 1px solid rgba(255,255,255,0.14);
+
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+
+			text-align: center;
+		}
+
+		.profile-panel img {
+
+			width: 190px;
+			height: 190px;
+
+			border-radius: 50%;
+			object-fit: cover;
+
+			margin-left: auto;
+			margin-right: auto;
+			margin-bottom: 2rem;
+		}
+
+		.profile-panel h1 {
+
+			font-size: 2.0rem;
+			line-height: 1.05;
+
+			margin: 0 0 1.5rem 0;
+
+			color: #f2f2f2;
+			font-weight: 700;
+		}
+
+		.profile-panel p {
+
+			font-size: 1.05rem;
+			line-height: 1.55;
+
+			margin: 0;
+
+			color: #dedede;
+			font-weight: 400;
+		}
+
+		.profile-panel a {
+			color: #ff8ec7;
+		}
+
+		/* RIGHT PANEL */
+
+		.content-panel {
+			display: flex;
+			flex-direction: column;
+			height: 100%;
+		}
+
+		.content-panel section {
+
+			flex: 1;
+
+			padding: 3rem 3.5rem;
+
+			border-bottom: 1px solid rgba(255,255,255,0.14);
+
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+		}
+
+		.content-panel section:last-child {
+			border-bottom: none;
+		}
+
+		.content-panel h2 {
+
+			font-size: 2rem;
+
+			margin: 0 0 1.2rem 0;
+
+			color: #f2f2f2;
+			font-weight: 700;
+		}
+
+		.content-panel p {
+
+			font-size: 1.05rem;
+			line-height: 1.6;
+
+			margin: 0 0 1.4rem 0;
+
+			color: #e2e2e2;
+			font-weight: 400;
+		}
+
+		.button {
+
+			border-color: rgba(255,255,255,0.35) !important;
+			color: #e8e8e8 !important;
+
+			font-family: Arial, sans-serif;
+			letter-spacing: 0.02em;
+		}
+
+		/* MOBILE */
+
+		@media screen and (max-width: 800px) {
+
+			body {
+				overflow: auto;
+				padding: 2rem 0;
+			}
+
+			.site-card {
+
+				grid-template-columns: 1fr;
+
+				height: auto;
+
+				width: calc(100vw - 2rem);
+			}
+
+			.profile-panel {
+
+				border-right: none;
+				border-bottom: 1px solid rgba(255,255,255,0.14);
+
+				padding: 3rem 2rem;
+			}
+
+			.content-panel section {
+				padding: 3rem 2rem;
+			}
+		}
+
+	</style>
+
+</head>
+
+<body>
+
+	<div id="main">
+
+		<div class="site-card">
+
+			<!-- LEFT SIDE -->
+
+			<div class="profile-panel">
+
+				<img src="images/avatar.png" alt="Ava Morrissey">
+
+				<h1>
+					Dr. Ava<br>
+					Morrissey
+				</h1>
+
+				<p>
+					STELa Postdoctoral Fellow<br>
+					Carnegie Observatories<br>
+					Pasadena, California<br>
+
+					<a href="mailto:amorrissey@carnegiescience.edu">
+						amorrissey@carnegiescience.edu
+					</a>
+				</p>
+
+			</div>
+
+			<!-- RIGHT SIDE -->
+
+			<div class="content-panel">
+
+				<section>
+
+					<h2>About Me</h2>
+
+					<p>
+						I'm an Irish astrophysicist studying how exoplanets,
+						planets that orbit stars outside of our Solar System,
+						form and evolve.
+					</p>
+
+				</section>
+
+				<section>
+
+					<h2>Research Interests</h2>
+
+					<p>
+						My research focuses on observations of
+						<strong style="color:#f2a65a;">atmospheric escape</strong>,
+						using both <a href="https://iopscience.iop.org/article/10.3847/1538-3881/ad6a53" target="_blank" style="color:white;">space-</a> and <a href="https://iopscience.iop.org/article/10.3847/1538-3881/ade1da" target="_blank" style="color:white;">ground-</a>based telescopes.
+						My main focus is working on the <a href="https://www.stsci.edu/hst-program-info/program/?program=17804" target="_blank" style="color:#ff8ec7;">STELa program</a>,
+						a multi-cycle NASA/Hubble Space Telescope program aimed at understanding
+						how hydrogen escape affects the closest transiting planets.
+						I'm also interested in developing new techniques to observe smaller exoplanet
+						atmospheres using ground-based instruments here at Carnegie.
+					</p>
+
+                    <ul class="actions">
+                    
+                    	<li>
+                    
+                    		<a href="https://ui.adsabs.harvard.edu/search/filter_database_fq_database=AND&filter_database_fq_database=database%3A%22astronomy%22&fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3A%22astronomy%22)&p_=0&q=author%3A%22Morrissey%2C%20Ava%22&sort=date%20desc%2C%20bibcode%20desc"
+                    		   class="button icon solid fa-file"
+                    		   target="_blank">
+                    
+                    			NASA ADS
+                    
+                    		</a>
+                    
+                    	</li>
+                    
+                    	<li>
+                    
+                    		<a href="cv.pdf"
+                    		   class="button icon solid fa-download"
+                    		   target="_blank">
+                    
+                    			CV
+                    
+                    		</a>
+                    
+                    	</li>
+                    
+                    </ul>
+
+				</section>
+
+			</div>
+
+		</div>
+
+	</div>
+
+</body>
+</html>
